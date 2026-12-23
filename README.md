@@ -1,66 +1,53 @@
-# Desenvolvimento em Python — Atividades Acadêmicas
+# Desenvolvimento em Python
 
-Este repositório contém as soluções dos desafios e projetos desenvolvidos para a disciplina de Desenvolvimento em Python, cobrindo desde os fundamentos da linguagem até estruturas de dados, controle de fluxo, modularização, manipulação de arquivos, expressões regulares e Programação Orientada a Objetos (POO).
+Exercícios da disciplina de Desenvolvimento em Python, um arquivo por semana. Cada arquivo roda sozinho com Python 3.10 ou mais recente (a Semana 02 usa `match/case`).
 
-## Sobre o Projeto
+## O que tem em cada semana
 
-O objetivo deste repositório é consolidar o aprendizado prático em Python, aplicando boas práticas de programação, organização de código conforme a PEP 8 e resolução de problemas do mundo real.
+### Semana 01: `entregavel_semana01.py`
+Seis exercícios com `input()` e `print()`: troco, média de três notas, conversão de segundos para HH:MM:SS, desconto em porcentagem, par ou ímpar e nome invertido.
 
-## Etapas do Projeto
+### Semana 02: `entregavel_semana02.py`
+Condicionais e laços:
+- Classificação de cliente (Bronze, Prata, Ouro ou Diamante) por idade e renda, com `if/elif/else`.
+- Calculadora de quatro operações com `match/case`.
+- Leitura de cinco números com `for`, mostrando soma, média, maior e menor.
+- Senha com até três tentativas usando `while`.
 
-### Semana 01 — Fundamentos de Python e Prática Independente
-Resolução dos 6 mini-desafios focados na sintaxe básica, manipulação de variáveis, operadores e entrada/saída de dados:
-- **Calculadora de Troco:** Cálculo automático da diferença entre o valor pago e o valor da compra.
-- **Média de Notas:** Entrada de 3 notas via `input()` e exibição da média aritmética com 2 casas decimais.
-- **Conversor de Tempo:** Conversão de valores em segundos para o formato `HH:MM:SS`.
-- **Calculadora de Desconto:** Aplicação de percentual de desconto sobre o preço original do produto.
-- **Par ou Ímpar:** Verificação de paridade de números inteiros utilizando o operador de módulo `%`.
-- **Inversor de Nome:** Inversão de strings utilizando a técnica de slicing `[::-1]`.
+### Semana 03: `entregavel_semana03.py`
+Funções com parâmetros e retorno:
+- Calculadora que devolve `None` na divisão por zero.
+- Conversão de Celsius para Fahrenheit e validação de senha (8 caracteres, com letra e número).
+- `*args` para somar preços e `**kwargs` para montar a ficha de um aluno.
+- Cópia da lista antes de adicionar um item, para não alterar a original.
+- Média, mediana e moda, fatorial recursivo e um relatório de texto configurável.
+- Trechos em Portugol nos comentários.
 
-### Semana 02 — Estruturas de Controle e Repetição
-Resolução dos 4 desafios focados em tomada de decisão e laços de repetição:
-- **Classificador de Cliente:** Classificação de clientes nas categorias Bronze, Prata, Ouro ou Diamante com base em idade e renda usando `if/elif/else`.
-- **Menu de Operações Matemáticas:** Calculadora com 4 operações básicas utilizando a estrutura `match/case`.
-- **Análise de Números:** Leitura de 5 números via `input()` para cálculo de soma, média, maior e menor valor utilizando laço `for`.
-- **Sistema de Autenticação:** Validação de acesso com limite de 3 tentativas utilizando laço `while`.
+### Semana 04: `entregavel_semana04.py`
+Cadastro de produtos (nome, preço e categoria) digitado pelo usuário e guardado em uma lista de dicionários:
+- Filtra os produtos abaixo e acima de um valor de referência.
+- Ordena por preço com `sort()` e `sorted()`.
+- Lista as categorias sem repetição com `set()`.
+- Calcula o menor preço, o maior e a média, e guarda o resultado em uma tupla.
 
-### Semana 03 — Modularização, Funções e Estruturas Avançadas
-Organização de código modularizado aplicando conceitos de parâmetros, retornos, tratamento defensivo, `*args`, `**kwargs` e recursão:
-- **Módulo Calculadora:** Operações matemáticas básicas com tratamento defensivo de divisão por zero.
-- **Módulo Utilidades:** Funções para conversão de temperatura, validação de senha, cálculo de caixa (`*args`) e ficha de aluno (`**kwargs`).
-- **Lista Segura:** Manipulação defensiva de coleções mutáveis sem alterar a lista original.
-- **Funções Bônus e Avançadas:** Módulo estatístico (média, mediana, moda), função recursiva de fatorial e gerador de relatórios configuráveis.
-- **Equivalência em Portugal:** Demonstração da lógica em pseudocódigo comparada ao Python.
+Cada parte tem a versão equivalente em Portugol nos comentários, incluindo um Bubble Sort.
 
-### Semana 04 — Estruturas de Dados e Equivalência em Portugol
-Finalização do sistema de produtos aplicando conceitos de Listas, Tuplas e Conjuntos em Python, incluindo a demonstração de equivalência lógica estrutural em Portugol.
-- **Cadastro e Filtragem:** Implementação de listas dinâmicas (`append()`) e laços de repetição para busca de valores.
-- **Ordenação:** Uso de `sort()` e `sorted()` contrastado com a lógica manual do Bubble Sort.
-- **Categorias Únicas:** Utilização de `set()` para a eliminação automática de elementos duplicados.
-- **Estatísticas:** Extração de métricas de preços (menor, maior, média) consolidadas de forma segura em uma tupla imutável.
+### Semana 05: `entregavel_semana05.py`
+Lê um arquivo CSV de clientes (`dados_clientes.csv`) e confere o formato de e-mail, CPF, telefone e data com expressões regulares (`re`). Se o arquivo não existir, o programa cria um de exemplo com seis clientes. No fim, mostra quantos registros passaram, quantos falharam e o motivo de cada falha.
+- Usa `try/except/else/finally` e uma exceção própria, `FormatoInvalidoError`.
+- A verificação do CPF olha só o formato (000.000.000-00), não os dígitos verificadores.
 
-### Semana 05 — Manipulação de Arquivos, Regex e Tratamento de Exceções
-Finalização do Sistema de Análise de Dados aplicando leitura segura de arquivos, validações avançadas de formatos e gestão robusta de erros.
-- **Leitura Segura:** Utilização de blocos `with open(..., encoding="utf-8")` para manipulação de arquivos de texto e CSV.
-- **Validação com Expressões Regulares (`re`):** Emprego de *raw strings* e metacaracteres para validação rigorosa de e-mails, CPFs, telefones e datas.
-- **Tratamento de Exceções Avançado:** Estruturas completas contendo `try/except/else/finally` para captura de `FileNotFoundError`, `ValueError` e `KeyError`.
-- **Exceção Personalizada:** Criação de classe de erro própria herdando de `Exception` para gerenciar regras específicas de validação de dados.
-- **Relatório Automatizado:** Processamento e consolidação de estatísticas de registros válidos e inválidos formatados por meio de *f-strings*.
+### Semana 06: `entregavel_semana06.py`
+Sistema de produtos com classes:
+- `Produto` é uma classe abstrata (`ABC`). `ProdutoFisico` e `ProdutoDigital` herdam dela, e `ProdutoPerecivel` herda de `ProdutoFisico`.
+- Cada tipo calcula o preço final de um jeito: o físico soma o frete, o digital tem 10% de desconto e o perecível soma o frete e tem 5% de desconto.
+- Os atributos usam `@property` e recusam valores inválidos, como preço ou estoque negativos.
+- `__str__`, `__repr__` e `__lt__` servem para exibir e ordenar os produtos.
 
-### Semana 06 — Programação Orientada a Objetos (POO)
-Desenvolvimento de um sistema completo modelado com princípios de POO, garantindo integridade de dados e polimorfismo.
-- **Classes e Abstração:** Utilização de classes base abstratas (`ABC`, `@abstractmethod`) para definir contratos estruturais.
-- **Herança e Reutilização:** Extensão de comportamentos utilizando `super().__init__()` para a hierarquia de classes.
-- **Encapsulamento Avançado:** Proteção de atributos com `@property` e validações estritas nos *setters* para impedir estados inválidos.
-- **Polimorfismo:** Sobrescrita de métodos em subclasses para demonstrar respostas distintas a uma mesma chamada.
-- **Métodos Especiais (Dunder):** Implementação de `__str__` e `__repr__` para representação limpa e amigável de objetos.
+## Como executar
 
-## Arquivos do Repositório
+```bash
+python entregavel_semana01.py
+```
 
-- `entregavel_semana01.py`: Código-fonte principal com as funções dos 6 mini-desafios da Semana 01.
-- `entregavel_semana02.py`: Código-fonte com as funções dos 4 desafios de estruturas de controle da Semana 02.
-- `entregavel_semana03.py`: Código-fonte com os módulos, funções e desafios avançados da Semana 03.
-- `entregavel_semana04.py`: Código-fonte com o sistema de produtos e a aplicação de estruturas de dados (Listas, Tuplas, Conjuntos) da Semana 04.
-- `entregavel_semana05.py`: Código-fonte do sistema de análise de dados com validação via regex e exceções personalizadas.
-- `entregavel_semana06.py`: Código-fonte do sistema orientado a objetos com classes abstratas, encapsulamento e polimorfismo.
-- `README.md`: Documentação e estrutura explicativa completa do repositório.
+Troque o número pelo da semana. As semanas 01, 02 e 04 pedem dados no terminal. As semanas 03, 05 e 06 rodam com exemplos prontos. A Semana 05 cria o `dados_clientes.csv` na pasta em que for executada.
