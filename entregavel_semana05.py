@@ -134,7 +134,7 @@ def carregar_registros(caminho_arquivo):
             linhas = arquivo.readlines()
     except FileNotFoundError:
         print(
-            f"Arquivo არ encontrado. Um arquivo de exemplo será criado."
+            f"Arquivo não encontrado. Um arquivo de exemplo será criado."
         )
         criar_arquivo_exemplo(caminho_arquivo)
 
